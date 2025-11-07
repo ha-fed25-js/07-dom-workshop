@@ -12,27 +12,31 @@
 </head>
 <body>
 
-	<header  class="lime lighten-4 green-text text-darken-3">
+	<header class="indigo lighten-3 indogo-text text-darken-3">
 		<h1> DOM workshop </h1>
 	</header>
 	<main class="indigo lighten-5">
 	<div class="main-content">
 
+		<p class="margin-bottom-1"> Kom ihåg att öppna utvecklarläget!
+			<code class="indigo lighten-4">F12</code> eller
+			<code class="indigo lighten-4">Ctrl+Shift+I</code>. </p>
 
-		<div class="card deep-purple white">
+		<!-- Kakor -->
+		<div class="card white">
 			<div class="card-content">
 				<h2> Kakor </h2>
 
 				<div class="switch">
 					<label>
 						<span>Nödvändiga kakor</span>
-						<input type="checkbox" checked disabled> <span class="lever"></span>
+						<input id="cookie-cb-1" type="checkbox" checked disabled> <span class="lever"></span>
 					</label>
 				</div>
 				<div class="switch">
 					<label>
 						<span>Inställningar</span>
-						<input type="checkbox"> <span class="lever"></span>
+						<input id="cookie-cb-2" type="checkbox"> <span class="lever"></span>
 					</label>
 				</div>
 				<div class="switch">
@@ -43,12 +47,9 @@
 				</div>
 
 				<a class="btn white indigo-text text-accent-2" role="button"> Inga kakor </a>
-				<!-- <a class="btn-flat white-text" style="border: 2px solid black;">Ghost 1</a>
-				<a class="btn-flat blue-text text-darken-2" style="border: 2px solid #1565c0;">Ghost 2</a>
-				<a class="btn-ghost" style="border: 2px solid #1565c0;">Ghost 3</a> -->
+				<a id="cookie-btn-primary" class="btn indigo accent-2 ml-medium" role="button"> Acceptera alla kakor </a>
 
-
-				<a class="btn indigo accent-2 ml-medium" role="button"> Acceptera alla kakor </a>
+				<p id="cookie-message-box"> Information till användaren visas här. </p>
 			</div>
 
 		</div>

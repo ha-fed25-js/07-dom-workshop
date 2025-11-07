@@ -49,6 +49,11 @@ code {
 }
 
 
+/* Använd för att göra så att ett element inte visas på webbsidan */
+.hide {
+	display: none;
+}
+
 /* ---------------------------------------- */
 
 .btn-ghost {
@@ -87,4 +92,54 @@ code {
 }
 .margin-bottom-1 {
 	margin-bottom: 1.0em;
+}
+
+.input-field > label {
+	top: -1.4em;
+}
+
+.input-field .helper-text {
+	min-height: 18px;  /* elementet ska ta lika stor plats om det inte innehåller någon text */
+	color: white;
+
+	&.error {
+		/* Lägg till klassen "error" för att göra texten synlig och röd. */
+		color: rgb(163, 24, 24);
+	}
+}
+
+.tabs {
+	flex-wrap: wrap;
+	height: unset;
+}
+.tabs .tab {
+	min-width: 6em;
+	position: relative;
+	color: #536dfe;
+	transition: 0.7s background-color;
+
+	&:hover {
+		/* text-decoration: underline; */
+		cursor: pointer;
+		background-color: #e8eaf6 ;
+	}
+
+	&:first-child { border-top-left-radius: 0.25rem; }
+	&:last-child { border-top-right-radius: 0.25rem; }
+}
+
+/* Skapa ett streck under den valda fliken */
+.tabs .tab::after {
+	content: "";
+	position: absolute;
+	left: 0;
+	bottom: 0;
+	width: 0;
+	height: 2px;
+	background-color: #2196f3;
+	transition: width 0.3s ease;
+}
+
+.tabs .tab.active::after {
+	width: 100%;
 }

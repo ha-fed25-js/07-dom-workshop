@@ -40,3 +40,12 @@ showMessageToUser('Detta är ett test att funktionen fungerar. Denna text har la
 2. lägg till en event listener till button-elementet
 3. inuti event listener ska du anropa funktionen showMessageToUser
 */
+
+
+const tabs = document.querySelectorAll(".tab");
+tabs.forEach(tab => {
+  tab.addEventListener("click", () => {
+    tabs.forEach(t => t.classList.remove("active"));
+    tab.classList.add("active");
+  });
+});

@@ -3,11 +3,13 @@
 <head>
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<title>Document</title>
+	<title> DOM workshop </title>
+	<link rel="shortcut icon" href="" type="image/x-icon">
 
 	<link rel="stylesheet" href="style/materialize/css/materialize.min.css">
 	<link rel="stylesheet" href="style/main.css">
 
+	<script type="module" src="style/materialize/js/materialize.min.js"></script>
 	<script type="module" src="src/1.js"></script>
 </head>
 <body>
@@ -68,17 +70,42 @@
 						placeholder=""
 						required
 						/>
-					<label for="user-name"> Användarnamn </label>
+					<label for="user-name"> Namn </label>
 					<span class="helper-text"> Eventuellt felmeddelande här. </span>
-
 				</div>
+
 				<div class="input-field">
-					<input id="email" type="email" class="">
-					<label for="email">Email</label>
-					<span class="helper-text"> Eventuellt felmeddelande här. </span>
+					<select id="movie-choice">
+						<option value="" disabled selected> Välj en film </option>
+						<option value="1"> Wicked: For Good </option>
+						<option value="2"> One Battle After Another </option>
+						<option value="3"> Zootropolis 2 </option>
+					</select>
 				</div>
 
-				<button id="user-btn" type="submit" class="btn indigo accent-2 ml-medium" role="button"> Spara ändringar </button>
+				<p id="movie-amount"> Du har bokat 2 biljetter. </p>
+				<a id="movie-btn-add" class="btn indigo accent-2 ml-medium" role="button"> Lägg till plats </a>
+
+				<div class="row">
+					<div class="col s3 input-field ">
+						<label> Placering </label>
+						<input class="movie-seat" type="number" value="45" />
+						<a class="btn white indigo-text text-accent-2" role="button"> Ta bort </a>
+					</div>
+					<div class="col s3 input-field ">
+						<label> Placering </label>
+						<input class="movie-seat" type="number" value="46" />
+						<a class="btn white indigo-text text-accent-2" role="button"> Ta bort </a>
+					</div>
+				</div>
+
+				<p class="">
+					Du har valt platserna: 45, 46
+				</p>
+
+				<div class="section">
+					<button id="user-btn" type="submit" class="btn indigo accent-2 ml-medium" role="button" disabled> Till kassan </button>
+				</div>
 			</div>
 		 </div>
 

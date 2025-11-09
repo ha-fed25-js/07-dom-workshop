@@ -48,6 +48,16 @@ code {
 	padding: 0.2em 0.6em;
 }
 
+/* Materialize behöver JavaScript för att styla select-element så vi gör det själva. */
+select {
+	display: block; width: 100%; padding: 0.8rem 0.5rem; border: 1px solid #9e9e9e; border-radius: 4px; background-color: white;
+
+	&:focus {
+		border-color: #2196f3;
+		outline: none;
+		box-shadow: 0 1px 0 0 #2196f3;
+	}
+}
 
 /* Använd för att göra så att ett element inte visas på webbsidan */
 .hide {
@@ -142,4 +152,8 @@ code {
 
 .tabs .tab.active::after {
 	width: 100%;
+}
+
+.short {
+	max-width: 6em;
 }
